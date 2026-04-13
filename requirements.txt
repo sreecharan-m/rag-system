@@ -1,0 +1,10 @@
+langchain-nvidia-ai-endpoints
+langchain
+langchain-core 
+langchain-community
+langchain-nvidia-ai-endpoints
+faiss-cpu 
+pypdf 
+python-dotenv 
+streamlit
+langchain-text-splitters

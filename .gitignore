@@ -1,0 +1,9 @@
+venv/
+faiss_index/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
