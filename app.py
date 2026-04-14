@@ -275,3 +275,11 @@ if question and "vector_store" in st.session_state:
 
 elif question:
     st.warning("Please upload and index documents first using the sidebar.")
+
+st.divider()
+st.markdown(
+    "<div style='text-align: center; color: gray; font-size: 14px;'>"
+    "made with ❤️ by Sree Charan Manivelan · sreecharan.email@gmail.com"
+    "</div>",
+    unsafe_allow_html=True
+)
